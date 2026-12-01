@@ -10,6 +10,8 @@ HireHub is a full-stack, enterprise-grade recruitment platform connecting Compan
 - **Backend Services:** Node.js, Express, MongoDB (Mongoose), Redis (BullMQ queues), Apache Kafka (event streaming), ImageKit.
 - **Security & Tokens:** In-memory short-lived Access Tokens (15m), HttpOnly Secure Refresh Tokens (7d), Session Rotation & Immediate Revocation.
 
+- **Rate Limiting:** Redis-based Token Bucket algorithm with 100-token capacity, gradual refill (1 token every 600ms), and atomic Lua script execution.
+
 ---
 
 ## Detailed Documentation
